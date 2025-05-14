@@ -4,7 +4,7 @@ Este repositorio actúa como portafolio técnico y muestra parte de mi trayector
 
 ## 🧭 Propósito
 
-Aquí se recopilan ejemplos reales de informes técnicos y pliegos de prescripciones redactados como parte de mis funciones laborales, especialmente en el contexto de contratación de servicios TIC. El objetivo es reflejar el enfoque técnico, normativo y organizativo que aplico en este tipo de documentación.
+Aquí se recopilan informes técnicos y pliegos de prescripciones redactados como parte de mis funciones laborales, especialmente en el contexto de contratación de servicios TIC. El objetivo es reflejar el enfoque técnico, normativo y organizativo que aplico en este tipo de documentación.
 
 ## 📄 Documento destacado
 
@@ -17,4 +17,3 @@ Ayuntamiento de Navalcarnero — 2025
 - [Metodología de redacción técnica](./Metodologia)
 - [Normativas aplicadas](./Normativa)
 - [Buenas prácticas aplicadas](./Buenas-practicas)
-
